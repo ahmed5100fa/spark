@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UniHome - سكن الطلبة</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- AOS CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <style>
+    body { font-family: 'Cairo', sans-serif; background-color: #f8f9fa; }
+    .navbar { background-color: #003366; }
+    .navbar-brand, .nav-link { color: #fff !important; }
+    .hero { background: url('https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat; color: #fff; text-align: center; padding: 120px 20px; }
+    .hero h1 { font-size: 2.8rem; font-weight: bold; }
+    .hero .btn-primary { background-color: #0066cc; border: none; }
+    .section-title { margin-bottom: 50px; font-weight: bold; text-align: center; }
+    .features i { font-size: 40px; color: #0066cc; }
+    .search-section { background-color: #fff; padding: 60px 20px; border-radius: 10px; margin-top: -40px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .listings { background-color: #f0f2f5; padding: 80px 20px; }
+    .card img { height: 200px; object-fit: cover; }
+    .trust { background-color: #fff; padding: 80px 20px; }
+    .testimonials { background-color: #f8f9fa; padding: 80px 20px; }
+    .testimonial-card { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+    .contact { background-color: #fff; padding: 80px 20px; }
+    .cta { background: linear-gradient(135deg, #003366, #0066cc); color: #fff; padding: 80px 20px; text-align: center; }
+    .cta .btn { background: #fff; color: #003366; font-weight: bold; }
+    footer { background-color: #002244; color: #ccc; padding: 50px 20px; }
+    footer h5 { color: #fff; margin-bottom: 20px; }
+    footer a { color: #ccc; text-decoration: none; display: block; margin-bottom: 10px; }
+    footer a:hover { color: #fff; }
+    .social-icons a { color: #ccc; margin: 0 10px; font-size: 20px; }
+    .social-icons a:hover { color: #fff; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">UniHome</a>
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="./index.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="#search">البحث عن سكن</a></li>
+          <li class="nav-item"><a class="nav-link" href="./student.html">التسجيل كطالب</a></li>
+          <li class="nav-item"><a class="nav-link" href="./owner.html">التسجيل كمالك</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">تواصل معنا</a></li>
+        </ul>
+        <a href="#" class="btn btn-sm btn-outline-light ms-3">تسجيل دخول</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1 data-aos="fade-up">سكن آمن وسهل للطلبة المغتربين</h1>
+    <p class="lead" data-aos="fade-up" data-aos-delay="200">اكتشف أفضل الشقق والسكن الطلابي بالقرب من جامعتك</p>
+    <a href="#listings" class="btn btn-primary mt-3" data-aos="zoom-in" data-aos-delay="400">ابدأ البحث الآن</a>
+  </section>
+
+  <!-- Search Section -->
+  <section class="search-section container" id="search" data-aos="fade-up">
+    <h3 class="text-center mb-4">ابحث عن سكنك</h3>
+    <form class="row g-3">
+      <div class="col-md-3">
+        <input type="text" class="form-control" placeholder="المدينة">
+      </div>
+      <div class="col-md-3">
+        <input type="number" class="form-control" placeholder="الحد الأقصى للسعر">
+      </div>
+      <div class="col-md-3">
+        <select class="form-select">
+          <option>نوع السكن</option>
+          <option>مشترك</option>
+          <option>خاص</option>
+        </select>
+      </div>
+      <div class="col-md-3 d-grid">
+        <button type="submit" class="btn btn-primary">بحث</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- Listings -->
+  <section class="listings" id="listings">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">شقق متاحة الآن</h2>
+      <div class="row g-4">
+        <!-- 6 Cards -->
+        <div class="col-md-4" data-aos="zoom-in">
+          <div class="card">
+            <img src="./images/R (1).jpeg" class="card-img-top" alt="apartment">
+            <div class="card-body">
+              <h5 class="card-title">شقة بالقرب من جامعة القاهرة</h5>
+              <p class="card-text">السعر: 2000 جنيه / شهر <br> 10 دقائق من الجامعة</p>
+              <a href="#" class="btn btn-primary">شوف التفاصيل</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+          <div class="card">
+            <img src="./images/powis-place-studio-420x234.jpg" class="card-img-top" alt="apartment">
+            <div class="card-body">
+              <h5 class="card-title">غرفة خاصة لطلاب الهندسة</h5>
+              <p class="card-text">السعر: 1500 جنيه / شهر <br> 5 دقائق من الجامعة</p>
+              <a href="#" class="btn btn-primary">شوف التفاصيل</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+          <div class="card">
+            <img src="./images/OIP.webp" class="card-img-top" alt="apartment">
+            <div class="card-body">
+              <h5 class="card-title">سكن مشترك للطالبات</h5>
+              <p class="card-text">السعر: 1200 جنيه / شهر <br> 15 دقيقة من الجامعة</p>
+              <a href="#" class="btn btn-primary">شوف التفاصيل</a>
+            </div>
+          </div>
+        </div>
+        <!-- Another 3 -->
+        <div class="col-md-4" data-aos="zoom-in">
+          <div class="card">
+            <img src="./images/608aedb4732bdf31d7eba280_main_img.jpeg" class="card-img-top" alt="apartment">
+            <div class="card-body">
+              <h5 class="card-title">استوديو مفروش بالكامل</h5>
+              <p class="card-text">السعر: 2500 جنيه / شهر <br> بجوار الكلية مباشرة</p>
+              <a href="#" class="btn btn-primary">شوف التفاصيل</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+          <div class="card">
+            <img src="./images/eyJidWNrZXQiOiJ1bmlsaXZpbmdjZG4iLCJrZXkiOiJpbWFnZXMvMmh6cnFxTTFTbjZFWm1DYlhvOFEuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6NjU1LCJoZWlnaHQiOjMzMCwiZml0IjoiY292ZXIifX19.jpeg" class="card-img-top" alt="apartment">
+            <div class="card-body">
+              <h5 class="card-title">شقة مع زملاء</h5>
+              <p class="card-text">السعر: 1800 جنيه / شهر <br> 8 دقائق من الجامعة</p>
+              <a href="#" class="btn btn-primary">شوف التفاصيل</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+          <div class="card">
+            <img src="./images/OIP (1).webp" class="card-img-top" alt="apartment">
+            <div class="card-body">
+              <h5 class="card-title">غرفة اقتصادية</h5>
+              <p class="card-text">السعر: 1000 جنيه / شهر <br> 20 دقيقة من الجامعة</p>
+              <a href="#" class="btn btn-primary">شوف التفاصيل</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+        <!-- Add More Cards Here (copy/paste) -->
+      </div>
+      <div class="text-center mt-4" data-aos="fade-up">
+        <a href="./listungs.html" class="btn btn-primary">عرض المزيد</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust & Safety -->
+  <section class="trust">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">ثقة وأمان</h2>
+      <div class="row g-4">
+        <div class="col-md-4 text-center" data-aos="zoom-in">
+          <i class="bi bi-file-earmark-text fs-1 text-primary"></i>
+          <h5 class="mt-3">عقود رسمية</h5>
+          <p>كل سكن مرتبط بعقود قانونية لضمان حقوقك.</p>
+        </div>
+        <div class="col-md-4 text-center" data-aos="zoom-in" data-aos-delay="100">
+          <i class="bi bi-star-fill fs-1 text-primary"></i>
+          <h5 class="mt-3">تقييمات حقيقية</h5>
+          <p>آراء الطلاب السابقين تساعدك في اتخاذ قرارك.</p>
+        </div>
+        <div class="col-md-4 text-center" data-aos="zoom-in" data-aos-delay="200">
+          <i class="bi bi-headset fs-1 text-primary"></i>
+          <h5 class="mt-3">دعم 24/7</h5>
+          <p>فريق دعم متاح دائمًا لمساعدتك.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">آراء الطلاب</h2>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="fade-up">
+          <div class="testimonial-card">
+            <p>"الموقع ساعدني ألاقي سكن آمن وقريب جدًا من جامعتي، والتجربة كانت ممتازة!"</p>
+            <h6 class="fw-bold">- أحمد، هندسة</h6>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="testimonial-card">
+            <p>"أسعار مناسبة جدًا مقارنة بالمكاتب، وخدمة العملاء ممتازة."</p>
+            <h6 class="fw-bold">- سارة، طب</h6>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="testimonial-card">
+            <p>"التقييمات من الطلاب السابقين ساعدتني أختار المكان الصح بدون قلق."</p>
+            <h6 class="fw-bold">- محمد، تجارة</h6>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Us -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">تواصل معنا</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <form data-aos="fade-up" data-aos-delay="200">
+            <div class="mb-3">
+              <input type="text" class="form-control" placeholder="الاسم">
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control" placeholder="البريد الإلكتروني">
+            </div>
+            <div class="mb-3">
+              <textarea class="form-control" rows="5" placeholder="رسالتك"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">إرسال</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h2 data-aos="zoom-in">جاهز تبدأ تجربتك في السكن بسهولة وأمان؟</h2>
+    <p data-aos="zoom-in" data-aos-delay="200">انضم لآلاف الطلاب اللي لقوا سكنهم المناسب مع UniHome</p>
+    <a href="#" class="btn mt-3" data-aos="zoom-in" data-aos-delay="400">ابدأ الآن</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3">
+          <h5>عن UniHome</h5>
+          <p>منصة موثوقة لمساعدة الطلاب المغتربين في إيجاد سكن آمن ومناسب بسهولة.</p>
+        </div>
+        <div class="col-md-3">
+          <h5>روابط سريعة</h5>
+          <a href="#">الرئيسية</a>
+          <a href="#">البحث عن سكن</a>
+          <a href="#">التسجيل كطالب</a>
+          <a href="#">التسجيل كمالك</a>
+        </div>
+        <div class="col-md-3">
+          <h5>الدعم</h5>
+          <a href="#">الأسئلة الشائعة</a>
+          <a href="#">سياسات الاستخدام</a>
+          <a href="#">الخصوصية</a>
+        </div>
+        <div class="col-md-3">
+          <h5>تابعنا</h5>
+          <div class="social-icons">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="mt-4">
+      <p class="text-center">© 2025 UniHome - جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+  </script>
+</body>
+</html>
